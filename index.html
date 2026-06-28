@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CHENDOXIU - Personal Motion Portfolio</title>
+    <meta
+      name="description"
+      content="CHENDOXIU 的个人网站，展示 AI 产品设计、前端开发、交互动效和数字体验作品。"
+    />
+    <meta name="theme-color" content="#111111" />
+    <meta property="og:title" content="CHENDOXIU - Personal Motion Portfolio" />
+    <meta
+      property="og:description"
+      content="AI 产品设计、前端开发、交互动效和数字体验作品集。"
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="motion-field" aria-hidden="true"></canvas>
+    <div class="texture" aria-hidden="true"></div>
+
+    <a class="skip-link" href="#work">跳到作品</a>
+
+    <header class="notice">
+      <span>2026 可接远程项目</span>
+      <a href="mailto:hello@example.com">hello@example.com</a>
+    </header>
+
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="#home" aria-label="回到首页">
+        <span class="brand-mark">C</span>
+        <span class="brand-text">CHENDOXIU</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <a href="#work">作品</a>
+        <a href="#services">能力</a>
+        <a href="#process">方法</a>
+        <a href="#contact">联系</a>
+        <a class="nav-cta" href="#contact">开始合作</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="eyebrow">Independent Digital Designer / Frontend Builder</p>
+          <h1 id="hero-title">CHENDOXIU</h1>
+          <p class="hero-copy">
+            我把产品想法做成有质感、能转化、会动的网页体验。擅长 AI 工具流、
+            交互原型、前端落地和高完成度视觉系统。
+          </p>
+          <div class="hero-actions" aria-label="主要操作">
+            <a class="button primary" href="#work">查看作品 <span aria-hidden="true">→</span></a>
+            <a class="button secondary" href="#contact">联系我</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="个人状态">
+          <div>
+            <span class="panel-label">Focus</span>
+            <strong>AI Interfaces</strong>
+          </div>
+          <div>
+            <span class="panel-label">Stack</span>
+            <strong>Design + Code</strong>
+          </div>
+          <div>
+            <span class="panel-label">Delivery</span>
+            <strong>Prototype to Launch</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section work-section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Selected Work</p>
+            <h2 id="work-title">精选作品库</h2>
+          </div>
+          <p>
+            用类似素材库的方式展示个人项目：先让访客看见质量，再引导他们进入详情或联系。
+          </p>
+        </div>
+
+        <div class="toolbar" aria-label="作品筛选">
+          <div class="filter-group" role="group" aria-label="类型">
+            <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">
+              全部
+            </button>
+            <button class="chip" type="button" data-filter="featured" aria-pressed="false">
+              精选
+            </button>
+            <button class="chip" type="button" data-filter="ai" aria-pressed="false">
+              AI 产品
+            </button>
+            <button class="chip" type="button" data-filter="motion" aria-pressed="false">
+              动效
+            </button>
+            <button class="chip" type="button" data-filter="system" aria-pressed="false">
+              系统
+            </button>
+          </div>
+
+          <div class="sort-group" role="group" aria-label="排序">
+            <button class="chip sort is-active" type="button" data-sort="mixed" aria-pressed="true">
+              Mixed
+            </button>
+            <button class="chip sort" type="button" data-sort="recent" aria-pressed="false">
+              Recent
+            </button>
+            <button class="chip sort" type="button" data-sort="impact" aria-pressed="false">
+              Impact
+            </button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+          <article
+            class="project-card is-featured reveal"
+            data-kind="featured ai system"
+            data-date="2026-06"
+            data-impact="98"
+          >
+            <div class="preview preview-command" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">AI Dashboard</p>
+              <h3>Prompt Ops Control Room</h3>
+              <p>给 AI 工作流团队使用的提示词、指标和版本管理控制台。</p>
+              <div class="tags">
+                <span>React</span>
+                <span>UX System</span>
+                <span>Analytics</span>
+              </div>
+              <a href="#contact">预约演示 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article
+            class="project-card reveal"
+            data-kind="featured motion"
+            data-date="2026-05"
+            data-impact="92"
+          >
+            <div class="preview preview-liquid" aria-hidden="true">
+              <span></span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Motion Landing</p>
+              <h3>Liquid Product Launch</h3>
+              <p>面向新产品发布的沉浸式首屏、滚动节奏和转化路径设计。</p>
+              <div class="tags">
+                <span>GSAP-like</span>
+                <span>Visual Design</span>
+                <span>Launch</span>
+              </div>
+              <a href="#contact">查看方案 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article
+            class="project-card reveal"
+            data-kind="ai system"
+            data-date="2026-04"
+            data-impact="88"
+          >
+            <div class="preview preview-cards" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">AI Toolkit</p>
+              <h3>Research Copilot Kit</h3>
+              <p>把文档检索、摘要、引用和导出整合成一个轻量研究工作台。</p>
+              <div class="tags">
+                <span>RAG</span>
+                <span>Workflow</span>
+                <span>Prototype</span>
+              </div>
+              <a href="#contact">聊聊细节 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article
+            class="project-card reveal"
+            data-kind="featured system"
+            data-date="2026-03"
+            data-impact="90"
+          >
+            <div class="preview preview-grid" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Design System</p>
+              <h3>Founder OS Interface</h3>
+              <p>给创始人仪表盘设计的一套密集、清晰、可持续扩展的界面系统。</p>
+              <div class="tags">
+                <span>Tokens</span>
+                <span>Components</span>
+                <span>SaaS</span>
+              </div>
+              <a href="#contact">获取报价 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article
+            class="project-card reveal"
+            data-kind="motion"
+            data-date="2026-01"
+            data-impact="80"
+          >
+            <div class="preview preview-audio" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Interactive Story</p>
+              <h3>Audio Visual Archive</h3>
+              <p>音乐人和创作者作品归档页，围绕声音波形与时间线展开。</p>
+              <div class="tags">
+                <span>Canvas</span>
+                <span>Archive</span>
+                <span>Story</span>
+              </div>
+              <a href="#contact">合作创作 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article
+            class="project-card reveal"
+            data-kind="ai"
+            data-date="2025-12"
+            data-impact="84"
+          >
+            <div class="preview preview-orbit" aria-hidden="true">
+              <span></span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">AI Agent</p>
+              <h3>Agent Landing Suite</h3>
+              <p>为 AI Agent 产品设计的高信任首屏、能力卡片和交互式 FAQ。</p>
+              <div class="tags">
+                <span>Conversion</span>
+                <span>Copywriting</span>
+                <span>Frontend</span>
+              </div>
+              <a href="#contact">定制页面 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section services" id="services" aria-labelledby="services-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Capabilities</p>
+            <h2 id="services-title">能交付什么</h2>
+          </div>
+          <p>从视觉方向到可上线前端，尽量减少“看起来不错但不能用”的落差。</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <span class="service-index">01</span>
+            <h3>个人品牌网站</h3>
+            <p>首屏叙事、作品结构、联系转化和部署交付。</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-index">02</span>
+            <h3>产品落地页</h3>
+            <p>面向 SaaS、AI 工具、课程、服务产品的高完成度页面。</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-index">03</span>
+            <h3>交互动效原型</h3>
+            <p>用滚动、悬停、背景和微交互让体验更有记忆点。</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-index">04</span>
+            <h3>设计系统整理</h3>
+            <p>颜色、排版、组件和内容模块的统一规范。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section process" id="process" aria-labelledby="process-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Process</p>
+            <h2 id="process-title">合作方式</h2>
+          </div>
+          <p>先把方向定准，再快速推进到可点击、可测试、可上线。</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="reveal">
+            <span>1</span>
+            <div>
+              <h3>定位与内容</h3>
+              <p>明确受众、目标动作、页面结构和作品优先级。</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span>2</span>
+            <div>
+              <h3>视觉与动效</h3>
+              <p>确定风格方向，做出首屏、卡片系统和关键动效。</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span>3</span>
+            <div>
+              <h3>开发与部署</h3>
+              <p>完成响应式前端、性能优化、表单链接和静态部署。</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-copy">
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-title">把你的个人网站做成可被记住的入口。</h2>
+          <p>
+            把这里替换成你的真实邮箱、微信、Calendly 或作品集链接。当前表单会打开邮箱客户端，
+            适合纯静态部署。
+          </p>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <label>
+            名称
+            <input name="name" type="text" placeholder="你的名字" required />
+          </label>
+          <label>
+            邮箱
+            <input name="email" type="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            项目想法
+            <textarea name="message" rows="5" placeholder="简单说说你想做什么"></textarea>
+          </label>
+          <button class="button primary" type="submit">发送邮件 <span aria-hidden="true">→</span></button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>CHENDOXIU © 2026</span>
+      <a href="#home">回到顶部</a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
